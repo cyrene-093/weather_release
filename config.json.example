@@ -1,0 +1,9 @@
+{
+  "api_key": "在此填写和风天气 API Key",
+  "api_host": "https://你的专属域名.qweatherapi.com",
+  "default_city": "北京",
+  "hours_enabled": true,
+  "air_enabled": true,
+  "indices_enabled": true,
+  "astronomy_enabled": true
+}
